@@ -18,4 +18,4 @@
 
 ---
 
-**Автор:** [MomsyClumsy](https://github.com/MomsyClumsy)
+**Автор:** [Марина Комкова](https://github.com/marina-komkova)
